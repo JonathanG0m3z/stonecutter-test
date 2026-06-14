@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Base de datos local de conversaciones
+conversations.db
+
+# Base de datos vectorial local (ChromaDB)
+rag/chroma_db/
+
+# Base de datos de muestra (se regenera con skills-test/setup-test-database.py)
+skills-test/data/sample.db
